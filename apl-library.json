@@ -1,18 +1,19 @@
 {
-  "name": "fabric",
-  "version": "1.0.0",
-  "title": "مكتبة fabric للغة APL",
-  "description": "تنفيذ أوامر عن بعد عبر SSH. كلمات عربية للغة APL تلف حزمة fabric.",
-  "entry": "fabric_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fabric"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fabric"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fabric"
+ "name": "fabric",
+ "version": "1.0.0",
+ "title": "مكتبة fabric للغة APL",
+ "description": "تنفيذ أوامر عن بعد عبر SSH. كلمات عربية للغة APL تلف حزمة fabric.",
+ "entry": "fabric_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fabric"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fabric"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fabric",
+ "package": "fabric"
 }
